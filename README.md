@@ -4,6 +4,8 @@
 ![Sigma](https://img.shields.io/badge/Sigma-7%20rules-blueviolet)
 ![YARA](https://img.shields.io/badge/YARA-4%20rules-orange)
 
+English · [Kurmancî](README.kmr.md)
+
 Read-only scanner and detection rules for the trojanized **`anthropic.claude-code@2.1.313`** extension.
 
 > [!WARNING]
