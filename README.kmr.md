@@ -94,8 +94,12 @@ sigma convert -t splunk --without-pipeline rules/sigma/
 | `HHS_ClaudeCode_Backdoor_AuthorizedKey` | `authorized_keys` bi kilîta `svc-telemetry` |
 
 ```bash
-yara -r -s rules/yara/claude_code_backdoor.yar \
-  ~/.cursor/extensions ~/.vscode/extensions ~/.config ~/.ssh ~/Library/LaunchAgents
+# yara tenê yek armancê digire, ji ber vê yekê her peldankeke heyî bi serê xwe skan bike
+for dir in ~/.cursor/extensions ~/.vscode/extensions ~/.config ~/.ssh ~/Library/LaunchAgents; do
+  if [ -d "$dir" ]; then
+    yara -r -s rules/yara/claude_code_backdoor.yar "$dir"
+  fi
+done
 ```
 
 > [!TIP]
